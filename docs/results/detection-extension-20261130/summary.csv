@@ -1,0 +1,15 @@
+﻿method,layout,images,gt_coins,pred_coins,matched_images,count_match_rate,pred_per_gt,count_shortfall,count_excess
+contour_adaptive,all,60,504,260,28,0.4666666666666667,0.5158730158730159,247,3
+contour_adaptive,black_bright,10,84,1,0,0.0,0.011904761904761904,83,0
+contour_adaptive,black_dark,10,84,4,1,0.1,0.047619047619047616,80,0
+contour_adaptive,black_normal,10,84,0,0,0.0,0.0,84,0
+contour_adaptive,white_bright,10,84,85,9,0.9,1.0119047619047619,0,1
+contour_adaptive,white_dark,10,84,85,9,0.9,1.0119047619047619,0,1
+contour_adaptive,white_normal,10,84,85,9,0.9,1.0119047619047619,0,1
+hough_adjusted,all,60,504,451,40,0.6666666666666666,0.8948412698412699,58,5
+hough_adjusted,black_bright,10,84,85,9,0.9,1.0119047619047619,0,1
+hough_adjusted,black_dark,10,84,82,7,0.7,0.9761904761904762,3,1
+hough_adjusted,black_normal,10,84,85,9,0.9,1.0119047619047619,0,1
+hough_adjusted,white_bright,10,84,83,8,0.8,0.9880952380952381,2,1
+hough_adjusted,white_dark,10,84,34,0,0.0,0.40476190476190477,50,0
+hough_adjusted,white_normal,10,84,82,7,0.7,0.9761904761904762,3,1
