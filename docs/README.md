@@ -8,3 +8,4 @@
 | [Contour와 Hough 비교](hough-contour-comparison.md) | 이슈 #5 보고서용 비교표와 평가 범위 | 오현우 | 중간 비교 정리 |
 | 최종 보고서 | 결과·분석 보고서 | 정준영 | 예정 |
 | 발표 자료·시연 영상 | 최종 발표 | 정준영 | 예정 |
+| [확장 조건 Contour와 Hough 비교](hough-contour-extension-comparison.md) | 배경·조명 6조건, 60장 비교 | 오현우 | 비교 완료 |
